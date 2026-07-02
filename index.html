@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sport Flag | Tienda Deportiva</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#f5f5f5;
+}
+
+header{
+background:#d60000;
+color:white;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:32px;
+font-weight:bold;
+}
+
+.search{
+width:45%;
+display:flex;
+}
+
+.search input{
+width:100%;
+padding:12px;
+border:none;
+border-radius:8px 0 0 8px;
+outline:none;
+}
+
+.search button{
+padding:12px 20px;
+border:none;
+background:#111;
+color:white;
+cursor:pointer;
+border-radius:0 8px 8px 0;
+}
+
+.icons{
+display:flex;
+gap:20px;
+font-size:24px;
+cursor:pointer;
+}
+
+.banner{
+height:350px;
+background:linear-gradient(120deg,#111,#d60000);
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+color:white;
+text-align:center;
+}
+
+.banner h1{
+font-size:55px;
+margin-bottom:10px;
+}
+
+.banner p{
+font-size:20px;
+margin-bottom:25px;
+}
+
+.banner button{
+padding:15px 35px;
+font-size:18px;
+border:none;
+background:white;
+color:#d60000;
+border-radius:8px;
+cursor:pointer;
+font-weight:bold;
+transition:.3s;
+}
+
+.banner button:hover{
+transform:scale(1.05);
+}
+
+.categorias{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:30px;
+flex-wrap:wrap;
+}
+
+.categoria{
+background:white;
+padding:18px 30px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+cursor:pointer;
+transition:.3s;
+font-weight:bold;
+}
+
+.categoria:hover{
+background:#d60000;
+color:white;
+transform:translateY(-5px);
+}
+
+.productos{
+padding:40px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.info{
+padding:18px;
+}
+
+.precio{
+font-size:28px;
+font-weight:bold;
+color:#d60000;
+margin:10px 0;
+}
+
+.envio{
+color:green;
+font-weight:bold;
+margin-bottom:10px;
+}
+
+button.comprar{
+width:100%;
+padding:12px;
+background:#111;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-size:16px;
+}
+
+button.comprar:hover{
+background:#d60000;
+}
+
+footer{
+background:#111;
+color:white;
+padding:40px;
+text-align:center;
+margin-top:40px;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+gap:15px;
+}
+
+.search{
+width:100%;
+}
+
+.banner h1{
+font-size:36px;
+}
+
+.banner p{
+font-size:18px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+🏆 Sport Flag
+</div>
+
+<div class="search">
+<input type="text" placeholder="Buscar tenis, jerseys, balones...">
+<button>Buscar</button>
+</div>
+
+<div class="icons">
+❤️ 🛒 👤
+</div>
+
+</header>
+
+<section class="banner">
+
+<h1>TODO PARA EL DEPORTE</h1>
+
+<p>Las mejores marcas al mejor precio.</p>
+
+<button>Comprar ahora</button>
+
+</section>
+
+<section class="categorias">
+
+<div class="categoria">👟 Tenis</div>
+
+<div class="categoria">⚽ Fútbol</div>
+
+<div class="categoria">🏀 Básquetbol</div>
+
+<div class="categoria">🏋️ Gimnasio</div>
+
+<div class="categoria">🎽 Running</div>
+
+<div class="categoria">🎒 Accesorios</div>
+
+</section>
+
+<section class="productos">
+
+<!-- Producto 1 -->
+<div class="card">
+<img src="C:\Users\gutie\OneDrive\Desktop\index flor\Captura de pantalla 2026-06-26 190726.png" alt="Tachones">
+<div class="info">
+<h3>Tenis Running Pro</h3>
+<div class="precio">$1,100</div>
+<div class="envio">🚚 Envío gratis</div>
+<p>⭐⭐⭐⭐⭐ (145)</p>
+<button class="comprar" onclick="agregar('Tachos Running Pro',1100)">
+Agregar al carrito
+</button>
+</div>
+</div>
+
+<!-- Producto 2 -->
+<div class="card">
+<img src="C:\Users\gutie\OneDrive\Desktop\index flor\ComfyUI_00058.webp" alt="Jersey">
+<div class="info">
+<h3>Jersey Deportivo</h3>
+<div class="precio">$199</div>
+<div class="envio">🚚 Envío gratis</div>
+<p>⭐⭐⭐⭐☆ (87)</p>
+<button class="comprar" onclick="agregar('Jersey Deportivo',799)">
+Agregar al carrito
+</button>
+</div>
+</div>
+
+<!-- Producto 3 -->
+<div class="card">
+<img src="C:\Users\gutie\OneDrive\Desktop\index flor\7cade675-de5f-45a6-be2a-f67bee914578.0de71a401699a4ec73ffcd05a23da6bd.avif" alt="Balón">
+<div class="info">
+<h3>Balón Profesional</h3>
+<div class="precio">$349.99</div>
+<div class="envio">🚚 Envío gratis</div>
+<p>⭐⭐⭐⭐⭐ (210)</p>
+<button class="comprar" onclick="agregar('Balón Profesional',349)">
+Agregar al carrito
+</button>
+</div>
+</div>
+
+<!-- Producto 4 -->
+<div class="card">
+<img src="C:\Users\gutie\OneDrive\Desktop\index flor\1125604061.avif" alt="Mochila">
+<div class="info">
+<h3>Mochila Deportiva</h3>
+<div class="precio">$520</div>
+<div class="envio">🚚 Envío gratis</div>
+<p>⭐⭐⭐⭐☆ (65)</p>
+<button class="comprar" onclick="agregar('Mochila Deportiva',599)">
+Agregar al carrito
+</button>
+</div>
+</div>
+
+<!-- Producto 5 -->
+<div class="card">
+<img src="C:\Users\gutie\OneDrive\Desktop\index flor\61SJ94tiFIL.jpg" alt="Sudadera">
+<div class="info">
+<h3>Sudadera Sport</h3>
+<div class="precio">$199.99</div>
+<div class="envio">🚚 Envío gratis</div>
+<p>⭐⭐⭐⭐⭐ (120)</p>
+<button class="comprar" onclick="agregar('Sudadera Sport',899)">
+Agregar al carrito
+</button>
+</div>
+</div>
+
+<!-- Producto 6 -->
+<div class="card">
+<img src="C:\Users\gutie\OneDrive\Desktop\index flor\172369586116jpg.jpg" alt="Guantes">
+<div class="info">
+<h3>Guantes Fitness</h3>
+<div class="precio">$349.99</div>
+<div class="envio">🚚 Envío gratis</div>
+<p>⭐⭐⭐⭐☆ (52)</p>
+<button class="comprar" onclick="agregar('Guantes Fitness',349)">
+Agregar al carrito
+</button>
+</div>
+</div>
+
+<!-- Producto 7 -->
+<div class="card">
+<img src="C:\Users\gutie\OneDrive\Desktop\index flor\images (1).jpg" alt="bucal">
+<div class="info">
+<h3>Bucal gummy</h3>
+<div class="precio">$300</div>
+<div class="envio">🚚 Envío gratis</div>
+<p>⭐⭐⭐⭐☆ (52)</p>
+<button class="comprar" onclick="agregar( Bucal gummy',300)">
+Agregar al carrito
+</button>
+</div>
+</div>
+
+<!-- Producto 8 -->
+<div class="card">
+<img src="C:\Users\gutie\OneDrive\Desktop\index flor\FLAG_NERIAS_MORADO.webp" alt="banderas">
+<div class="info">
+<h3>flags</h3>
+<div class="precio">$200</div>
+<div class="envio">🚚 Envío gratis</div>
+<p>⭐⭐⭐⭐☆ (52)</p>
+<button class="comprar" onclick="agregar( Banderas',200)">
+Agregar al carrito
+</button>
+</div>
+</div>
+
+<!-- Producto 9 -->
+<div class="card">
+<img src="C:\Users\gutie\OneDrive\Desktop\index flor\images.jpg" alt="Lentes pros">
+<div class="info">
+<h3>Lentes prog </h3>
+<div class="precio">$180</div>
+<div class="envio">🚚 Envío gratis</div>
+<p>⭐⭐⭐⭐☆ (52)</p>
+<button class="comprar" onclick="agregar( lentes prog',180)">
+Agregar al carrito
+</button>
+</div>
+</div>
+
+
+</section>
+
+<footer>
+
+<h2>🏆 Sport Flag</h2>
+
+<p>Tu tienda deportiva favorita.</p>
+
+<p>© 2026 Todos los derechos reservados.</p>
+
+</footer>
+
+<script>
+
+let carrito = [];
+let total = 0;
+
+function agregar(nombre, precio){
+
+carrito.push({
+nombre:nombre,
+precio:precio
+});
+
+total += precio;
+
+alert(
+nombre +
+" agregado al carrito.\n\nProductos: " +
+carrito.length +
+"\nTotal: $" +
+total
+);
+
+}
+
+</script>
+
+</body>
+</html>
